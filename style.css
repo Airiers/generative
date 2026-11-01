@@ -4,6 +4,14 @@ body {
   justify-content: center;
   margin: 0;
   padding: 20px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("https://i.pinimg.com/736x/fb/2e/90/fb2e905fa1e83ad7c47341a7b2ebc5f3.jpg");
+  background-size: 100%;
+  color: white;
+  font-weight: 600;
+  font-family: "Aldrich";
+  line-height: 3em;
 }
 
 main {
@@ -20,6 +28,9 @@ input {
   width: 100%;
   max-width: 400px;
   box-sizing: border-box;
+  background-image: linear-gradient(rgb(80, 80, 80), rgb(50, 50, 50));
+  text-align: center;
+  font-family: "Aldrich";
 }
 
 form {
@@ -57,6 +68,9 @@ form {
   align-items: center;
   text-align: center;
   width: 100%;
+  color: white;
+  font-family: "Orbitron";
+  line-height: 1em;
 }
 
 .card img {
@@ -67,7 +81,7 @@ form {
 }
 
 .diff {
-  font-weight: bold;
+  font-weight: 800;
 }
 
 .diff.after {
