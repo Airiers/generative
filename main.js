@@ -63,7 +63,7 @@ document.querySelector("#start").addEventListener("click", () => {
 });
 
 function getDiff(eventDate, birthDate) {
-  const when = eventDate < birthDate ? "avant vous :" : "après vous :";
+  const when = eventDate < birthDate ? "avant vous" : "après vous";
 
   const early = eventDate < birthDate ? eventDate : birthDate;
   const late = eventDate < birthDate ? birthDate : eventDate;
@@ -104,7 +104,7 @@ function createCard(event, birthDate) {
 
   const p = document.createElement("p");
   const span = document.createElement("span");
-  span.classList.add("diff", when === "après vous :" ? "before" : "after");
+  span.classList.add("diff", when === "après vous" ? "before" : "after");
 
   let text = "";
   if (years > 0) {

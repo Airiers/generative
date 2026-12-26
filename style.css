@@ -5,7 +5,7 @@ body {
   margin: 0;
   padding: 20px;
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
     url("https://i.pinimg.com/736x/fb/2e/90/fb2e905fa1e83ad7c47341a7b2ebc5f3.jpg");
   background-size: 100%;
   color: white;
@@ -15,7 +15,7 @@ body {
 }
 
 main {
-  width: min(90%, 1200px);
+  width: min(95%, 1500px);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -56,21 +56,36 @@ form {
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
   width: 100%;
-  font-size: 20px;
+  font-size: 30px;
 }
 
 .card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  row-gap: 0;
+  justify-items: center;
   text-align: center;
   width: 100%;
   color: white;
-  font-family: "Orbitron";
-  line-height: 1em;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  line-height: 1;
+  padding: 0 10px;
+  border-radius: 5px;
 }
 
 .card img {
@@ -78,6 +93,14 @@ form {
   width: 150px;
   object-fit: contain;
   border-radius: 8px;
+}
+
+.card p {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 2; /* diff, nom */
+  row-gap: 0.3em;
+  justify-self: stretch;
 }
 
 .diff {
@@ -109,6 +132,31 @@ form {
 
   .cards {
     grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .card img {
+    height: 140px;
+    width: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  input {
+    font-size: 16px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(1, 1fr);
     gap: 20px;
   }
 
