@@ -638,5 +638,20 @@
     "name": "le premier long métrage entièrement réalisé par ordinateur",
     "date": "1996-03-27",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMgMl3HDSCq96INHEOwLCLOYv3YLndAdwZ9g16HkiZVLvX_6am54Ja7Ka&s=10"
+  },
+  {
+    "name": "la première image générée par un algorithme",
+    "date": "2015-01-01",
+    "image": "https://i.redd.it/9apet05dg5jc1.png"
+  },
+  {
+    "name": "la première image générée par une IA Stable Diffusion",
+    "date": "2021-01-05",
+    "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2021/01/dall-e1-1024x576.jpg?resize=1024,576&key=3bf8fec3"
+  },
+  {
+    "name": "Tay l'agent conversationnel Twitter de Microsoft",
+    "date": "2016-03-23",
+    "image": "https://static01.nyt.com/images/2016/03/25/business/25Tay_xp/25Tay_xp-articleLarge.jpg?quality=75&auto=avif&disable=upscale"
   }
 ]
