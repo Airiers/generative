@@ -200,7 +200,7 @@
     "image": "https://i.f1g.fr/media/figaro/1200x630_crop/2016/05/20/XVMd635d08a-1eb0-11e6-9ee6-ec20862de658.jpg"
   },
   {
-    "name": "Jeuxvideos.com",
+    "name": "Jeuxvideo.com",
     "date": "1997-01-01",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBjw7VOkqeW0_ODf0Iwkp9G7R2xcqu5rEsL0SiuULyiSB3Z6P9G573apgU&s=10"
   },
@@ -618,5 +618,25 @@
     "name": "l'Union Européenne",
     "date": "1993-11-01",
     "image": "https://www.touteleurope.eu/wp-content/uploads/2022/01/drapeau-europeen.jpg"
+  },
+  {
+    "name": "la Nintendo Switch 2",
+    "date": "2025-06-05",
+    "image": "https://static.fnac-static.com/multimedia/Images/FD/Comete/183186/CCP_IMG_1200x800/2443990.jpg"
+  },
+  {
+    "name": "Harry Potter à l'école des sorciers (livre)",
+    "date": "1997-10-09",
+    "image": "https://images.noosfere.org/couv/f/folioj0899-2007.jpg"
+  },
+  {
+    "name": "Harry Potter à l'école des sorciers (film)",
+    "date": "2001-12-05",
+    "image": "https://fr.web.img4.acsta.net/img/e7/3e/e73e85182622161d9546ca494a4db564.jpg"
+  },
+  {
+    "name": "le premier long métrage entièrement réalisé par ordinateur",
+    "date": "1996-03-27",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMgMl3HDSCq96INHEOwLCLOYv3YLndAdwZ9g16HkiZVLvX_6am54Ja7Ka&s=10"
   }
 ]
