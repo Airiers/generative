@@ -30,7 +30,7 @@
     "image": "https://focus.huffingtonpost.fr/2022/07/24/0/0/0/0/1024/682/60/0/1fbe55f_1658681774108-5c9342d22400003500c77788.jpeg"
   },
   {
-    "name": "le premier pas sur la Lune",
+    "name": "les premiers pas sur la Lune",
     "date": "1969-07-20",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ZJXHMBwDRVL3KrX0PqxtR9BXkqbHnY3KiGubpwdlMg&s=10"
   },
@@ -653,5 +653,30 @@
     "name": "Tay l'agent conversationnel Twitter de Microsoft",
     "date": "2016-03-23",
     "image": "https://static01.nyt.com/images/2016/03/25/business/25Tay_xp/25Tay_xp-articleLarge.jpg?quality=75&auto=avif&disable=upscale"
+  },
+  {
+    "name": "la fondation de la NASA",
+    "date": "1958-07-29",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYjVRpzeAbQdt0pcod5aPUiGZHUaw_HBbE64AS6Lw4daPb8ihnhEIrTMF1&s=10"
+  },
+  {
+    "name": "la première poupée Barbie",
+    "date": "1959-03-09",
+    "image": "https://les-as-de-l-info.s3.amazonaws.com/images/1678209693_ephem-09%20mars_featured_image_single_960_540.jpg"
+  },
+  {
+    "name": "le premier satellite artificiel (Spoutnik 1)",
+    "date": "1957-10-04",
+    "image": "https://www.cieletespace.fr/uploads/editorial-media/2017/10/media-jir8t4-695acab224479763088067.jpg"
+  },
+  {
+    "name": "l'ouverture de Disneyland",
+    "date": "1955-07-17",
+    "image": "https://media.ouest-france.fr/v1/pictures/4b378c596973f6c381b73012cf15344a-30936583.jpg?width=360&client_id=eds&sign=c5724d62495292e9f964dcf8d83a903828b997a3ef7c6536e148d65db04ba080"
+  },
+  {
+    "name": "l'ouverture d'Euro Disney (Disneyland Paris)",
+    "date": "1992-04-12",
+    "image": "https://anotherretroworld.wordpress.com/wp-content/uploads/2017/04/image1-4.jpg"
   }
 ]
